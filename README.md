@@ -1,4 +1,4 @@
-# AIBAR SYSTEM
+# LAVORO — AIBAR SYSTEM
 
 AIBAR SYSTEM is a static PWA hosted with GitHub Pages. The Pages workflow runs the Node.js test suite, assembles only the browser application files, and publishes them over HTTPS.
 
