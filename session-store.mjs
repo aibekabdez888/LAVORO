@@ -1,0 +1,3 @@
+export function restoreSession(storage,key="aibar-session-v1"){try{const value=JSON.parse(storage.getItem(key)||"null");if(!value||typeof value.access_token!=="string"||typeof value.refresh_token!=="string"||!value.user||typeof value.user.id!=="string")return null;return value;}catch{return null;}}
+export function persistSession(storage,session,key="aibar-session-v1"){try{if(!session?.access_token||!session?.refresh_token||!session?.user?.id)return false;storage.setItem(key,JSON.stringify(session));return true;}catch{return false;}}
+export function clearSession(storage,key="aibar-session-v1"){try{storage.removeItem(key);}catch{}}
