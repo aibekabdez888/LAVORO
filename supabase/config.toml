@@ -1,0 +1,7 @@
+# Both handlers authenticate requests themselves: CRON_SECRET for the dispatcher,
+# and a Supabase user access token for send-test-push.
+[functions.deliver-push]
+verify_jwt = false
+
+[functions.send-test-push]
+verify_jwt = false
